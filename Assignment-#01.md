@@ -1,5 +1,4 @@
-*Self-Introduction  
-                                                                                       September 07 , 2022    
+*Self-Introduction                                                                                         September 07 , 2022    
   Name : Jeon Jung Hun  
   Student ID : 202125285    
   Department : Civil Engineering  
