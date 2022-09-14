@@ -10,6 +10,9 @@ QGIS download
 ![image](https://user-images.githubusercontent.com/112999790/190062102-b2e96ce9-c96b-41a7-86da-db7078d0d0b4.png)  
  
 Load data  
+![image](https://user-images.githubusercontent.com/112999790/190063995-362ce72e-6565-473e-ad8f-e4f70fd3665a.png)  
+
+
 
 
 
