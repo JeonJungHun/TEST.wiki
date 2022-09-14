@@ -5,8 +5,12 @@ Data download
 Data pre-processing  
 ![image](https://user-images.githubusercontent.com/112999790/190061518-d6c2098f-534b-451b-a20a-a27aafe707ab.png)  
   
-QGIS  
+QGIS 
+QGIS download
+![image](https://user-images.githubusercontent.com/112999790/190062102-b2e96ce9-c96b-41a7-86da-db7078d0d0b4.png)  
+ 
 Load data  
+
 
 
 
