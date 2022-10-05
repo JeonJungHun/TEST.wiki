@@ -19,3 +19,6 @@
 8.호주의 주요도시 위치 및 이름 설정하기  
 9.raster::extract() 함수로 주요도시의 매월 평균온도 추출하기  
 ![image](https://user-images.githubusercontent.com/112999790/193982356-70cb8d80-53d1-406d-9717-39c0a199a67d.png)
+![image](https://user-images.githubusercontent.com/112999790/193983523-bcb6b19e-9042-4ee8-b1a2-409bb9c7517b.png)  
+![image](https://user-images.githubusercontent.com/112999790/193983199-6d521776-2851-4af5-b3a7-be5fe2462c8b.png)
+
