@@ -20,6 +20,9 @@
 ![image](https://user-images.githubusercontent.com/112999790/198925910-6a4a58df-01d3-4eb4-910e-574aa9715272.png)  
 11.listings join attributes by location(summary)  
 ![image](https://user-images.githubusercontent.com/112999790/198926404-e928b955-1575-413d-9e89-e964f9d14373.png)  
+![image](https://user-images.githubusercontent.com/112999790/198938946-b16852e9-0342-4038-add5-15a0da75ee18.png)
+![image](https://user-images.githubusercontent.com/112999790/198939156-3ecc4e1f-6ffa-46cb-9bd1-d06e5c126aea.png)  
+
 
 
 
